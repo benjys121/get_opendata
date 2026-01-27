@@ -8,9 +8,8 @@ build-backend = "setuptools.build_meta"
 name = 'get_opendata'
 dynamic = ['0.01']
 dependencies = [
-  "numpy>=2.2.3",
   'sodapy',
-  'requests'[]
+  'requests'
 ]
 requires-python = ">=3.11"
 authors = [
