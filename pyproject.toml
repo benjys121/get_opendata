@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "setuptools_scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools_scm]
+
+[project]
+name = 'get_opendata'
+dynamic = ['0.01']
+dependencies = [
+  "numpy>=2.2.3",
+  'soda',
+  'requests'[]
+]
+requires-python = ">=3.11"
+authors = [
+  {name = "Keenan Chen", email = "cyt.keenan@gmail.com"},
+]
+readme = "README.md"
