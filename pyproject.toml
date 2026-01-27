@@ -9,7 +9,7 @@ name = 'get_opendata'
 dynamic = ['0.01']
 dependencies = [
   "numpy>=2.2.3",
-  'soda',
+  'sodapy',
   'requests'[]
 ]
 requires-python = ">=3.11"
