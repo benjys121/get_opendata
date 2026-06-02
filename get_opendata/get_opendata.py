@@ -11,7 +11,7 @@ def get_data(
     first_filter_field=None, first_filter_value=None, 
     second_filter_field=None, second_filter_value=None, 
     third_filter_field=None, third_filter_value=None,
-    app_token=None, base_sleep=5, limit=100000, max_retries=3, backoff_factor=2,
+    app_token="kjq2CVUY8KuvJyRpYHcQ5dfwj", base_sleep=5, limit=100000, max_retries=3, backoff_factor=2,
 ):
 
     client = Socrata(endpoint, app_token=app_token)
